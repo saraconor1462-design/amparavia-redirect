@@ -1,2 +1,3 @@
-# amparavia-redirect
-Temporary apex-to-www redirect for amparavia.com
+# amparavia.com apex redirect
+
+Temporary redirect from the apex domain to https://www.amparavia.com/.
